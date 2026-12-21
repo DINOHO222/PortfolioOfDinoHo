@@ -15,10 +15,9 @@ export default {
             },
             colors: {
                 chic: {
-                    black: '#1a1a1a',
-                    white: '#f4f4f0',
-                    orange: '#ff4f00',
-                    gray: '#a1a1aa'
+                    black: '#111111',
+                    white: '#ffffff',
+                    gray: '#777777'
                 }
             },
             animation: {
