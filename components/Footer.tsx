@@ -14,7 +14,7 @@ const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                     <h2
                         onClick={onOpenContact}
                         data-cursor="hover"
-                        className="text-[12vw] font-black uppercase leading-none mb-8 hover:text-chic-orange transition-colors cursor-pointer tracking-tighter select-none mix-blend-exclusion"
+                        className="text-[12vw] font-black uppercase leading-none mb-8 hover:text-chic-gray transition-colors cursor-pointer tracking-tighter select-none mix-blend-exclusion"
                     >
                         Let's Talk
                     </h2>
@@ -29,7 +29,7 @@ const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                     <button
                         onClick={onOpenContact}
                         data-cursor="hover"
-                        className="inline-block bg-chic-black text-white px-8 py-4 md:px-12 md:py-6 text-lg md:text-2xl font-bold uppercase hover:bg-chic-orange transition-all hover:scale-105 shadow-[6px_6px_0px_0px_rgba(255,79,0,1)] md:shadow-[8px_8px_0px_0px_rgba(255,79,0,1)] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] border border-transparent mb-12"
+                        className="inline-block bg-chic-black text-white px-8 py-4 md:px-12 md:py-6 text-lg md:text-2xl font-bold uppercase hover:bg-chic-gray transition-all hover:scale-105 shadow-[6px_6px_0px_0px_rgba(119,119,119,1)] md:shadow-[8px_8px_0px_0px_rgba(119,119,119,1)] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] border border-transparent mb-12"
                     >
                         CONTACT ME
                     </button>
