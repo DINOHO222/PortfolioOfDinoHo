@@ -15,7 +15,7 @@ const Hero: React.FC<HeroProps> = ({ onOpenContact }) => {
             {/* Abstract Geometric Background */}
             <div className="absolute inset-0 z-0 pointer-events-none opacity-20">
                 <div className="absolute top-[10%] left-[5%] w-[40vw] h-[40vw] md:w-[30vw] md:h-[30vw] border border-chic-black rounded-full mix-blend-multiply animate-float"></div>
-                <div className="absolute bottom-[10%] right-[5%] w-[35vw] h-[35vw] md:w-[25vw] md:h-[25vw] bg-chic-orange rounded-full mix-blend-multiply blur-[80px] md:blur-[100px] animate-pulse"></div>
+                <div className="absolute bottom-[10%] right-[5%] w-[35vw] h-[35vw] md:w-[25vw] md:h-[25vw] bg-chic-gray rounded-full mix-blend-multiply blur-[80px] md:blur-[100px] animate-pulse"></div>
             </div>
             <div className="absolute inset-0 z-0 opacity-5 pointer-events-none bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
 
@@ -33,7 +33,7 @@ const Hero: React.FC<HeroProps> = ({ onOpenContact }) => {
                     <button
                         onClick={onOpenContact}
                         data-cursor="hover"
-                        className="w-full md:w-auto bg-chic-black text-white px-10 py-4 text-lg font-bold uppercase hover:bg-chic-orange hover:scale-105 transition-all shadow-[8px_8px_0px_0px_rgba(255,79,0,1)] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] border border-transparent"
+                        className="w-full md:w-auto bg-chic-black text-white px-10 py-4 text-lg font-bold uppercase hover:bg-chic-gray hover:scale-105 transition-all shadow-[8px_8px_0px_0px_rgba(119,119,119,1)] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] border border-transparent"
                     >
                         聯絡我
                     </button>
