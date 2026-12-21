@@ -11,7 +11,7 @@ const Marquee: React.FC = () => {
             <React.Fragment key={i}>
                 <span 
                     className="text-[12vw] leading-none font-black uppercase mx-0 text-transparent"
-                    style={{ WebkitTextStroke: '1px #1a1a1a' }}
+                    style={{ WebkitTextStroke: '1px #111111' }}
                 >
                     {content}
                 </span>
@@ -24,7 +24,7 @@ const Marquee: React.FC = () => {
             <React.Fragment key={i}>
                 <span 
                     className="text-[12vw] leading-none font-black uppercase mx-0 text-transparent"
-                    style={{ WebkitTextStroke: '1px #1a1a1a' }}
+                    style={{ WebkitTextStroke: '1px #111111' }}
                 >
                     {content}
                 </span>
