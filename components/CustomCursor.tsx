@@ -54,7 +54,7 @@ const CustomCursor: React.FC = () => {
       {/* Main Dot */}
       <div 
         ref={cursorRef}
-        className={`fixed top-0 left-0 w-3 h-3 bg-chic-orange rounded-full pointer-events-none z-[9999] -ml-1.5 -mt-1.5 mix-blend-difference transition-transform duration-75 ease-out ${isClicking ? 'scale-75' : ''}`}
+        className={`fixed top-0 left-0 w-3 h-3 bg-chic-gray rounded-full pointer-events-none z-[9999] -ml-1.5 -mt-1.5 mix-blend-difference transition-transform duration-75 ease-out ${isClicking ? 'scale-75' : ''}`}
       />
       
       {/* Follower Ring */}
@@ -62,7 +62,7 @@ const CustomCursor: React.FC = () => {
         ref={followerRef}
         className={`fixed top-0 left-0 border border-chic-black rounded-full pointer-events-none z-[9998] -ml-6 -mt-6 transition-all duration-300 ease-out
         ${isHovering ? 'w-12 h-12 bg-chic-black/10 border-transparent scale-150' : 'w-12 h-12'}
-        ${isClicking ? 'scale-90 bg-chic-orange/20 border-chic-orange' : ''}
+        ${isClicking ? 'scale-90 bg-chic-gray/20 border-chic-gray' : ''}
         `}
       />
     </>
