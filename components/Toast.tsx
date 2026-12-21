@@ -10,12 +10,12 @@ const ToastConfig: Record<ToastType, { icon: React.ReactNode; bgClass: string; t
     },
     error: {
         icon: <AlertCircle className="w-5 h-5" />,
-        bgClass: 'bg-[#FF0000] border-[#FF0000]',
+        bgClass: 'bg-[#666666] border-[#666666]',
         textClass: 'text-white',
     },
     info: {
         icon: <Info className="w-5 h-5" />,
-        bgClass: 'bg-chic-orange border-chic-orange',
+        bgClass: 'bg-chic-gray border-chic-gray',
         textClass: 'text-chic-black',
     },
 };
