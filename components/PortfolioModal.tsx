@@ -33,16 +33,16 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
       onClick={onClose}
     >
       <div
-        className="bg-chic-white border-2 border-chic-black w-full max-w-2xl max-h-[90vh] overflow-y-auto relative shadow-[12px_12px_0px_0px_rgba(255,79,0,1)] animate-modal-pop origin-center perspective-1000 flex flex-col no-scrollbar"
+        className="bg-chic-white border-2 border-chic-black w-full max-w-2xl max-h-[90vh] overflow-y-auto relative shadow-[12px_12px_0px_0px_rgba(119,119,119,1)] animate-modal-pop origin-center perspective-1000 flex flex-col no-scrollbar"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
         <div className="bg-chic-black text-white p-4 md:p-6 sticky top-0 z-10 flex justify-between items-start border-b border-white/10">
           {/* Decorative corner accent */}
-          <div className="absolute top-0 left-0 w-2 h-full bg-chic-orange"></div>
+          <div className="absolute top-0 left-0 w-2 h-full bg-chic-gray"></div>
 
           <div className="pl-4 animate-slide-up-fade [animation-delay:100ms] opacity-0">
-            <span className="text-chic-orange font-mono text-xs tracking-widest uppercase mb-1 block">
+            <span className="text-chic-gray font-mono text-xs tracking-widest uppercase mb-1 block">
               Project Details
             </span>
             <h3 className="text-xl md:text-3xl font-bold uppercase tracking-wider font-serif leading-none pr-4">
@@ -51,7 +51,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
           </div>
           <button
             onClick={onClose}
-            className="hover:text-chic-orange transition-colors animate-slide-up-fade [animation-delay:150ms] opacity-0 shrink-0"
+            className="hover:text-chic-gray transition-colors animate-slide-up-fade [animation-delay:150ms] opacity-0 shrink-0"
           >
             <X className="w-6 h-6 md:w-8 md:h-8" />
           </button>
@@ -64,7 +64,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
           {modalDetails?.longDescription && (
             <div className="space-y-8">
               <div className="prose prose-lg max-w-none text-chic-black animate-slide-up-fade [animation-delay:200ms] opacity-0">
-                <h4 className="font-bold text-lg md:text-xl border-l-4 border-chic-orange pl-4 mb-4">開發心路歷程</h4>
+                <h4 className="font-bold text-lg md:text-xl border-l-4 border-chic-gray pl-4 mb-4">開發心路歷程</h4>
                 {/* Changed text color to chic-black and added font-medium for better readability */}
                 <p className="whitespace-pre-line text-chic-black font-medium leading-relaxed text-justify text-base md:text-lg">
                   {modalDetails.longDescription}
@@ -77,7 +77,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                     href={modalDetails.youtubeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-[#FF0000] hover:text-white hover:border-[#FF0000] transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-[#666666] hover:text-white hover:border-[#666666] transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
                   >
                     <Youtube className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
                     <div className="flex flex-col">
@@ -93,7 +93,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                     href={modalDetails.awardUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-orange hover:text-white hover:border-chic-orange transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-gray hover:text-white hover:border-chic-gray transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
                   >
                     <Trophy className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
                     <div className="flex flex-col">
@@ -109,7 +109,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                     href={modalDetails.webAppUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-orange hover:text-white hover:border-chic-orange transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+                    className="flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-gray hover:text-white hover:border-chic-gray transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
                   >
                     <Globe className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
                     <div className="flex flex-col text-left">
@@ -140,7 +140,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                 {modalDetails.featureImages && modalDetails.featureImages.length > 0 && (
                   <button
                     onClick={() => setShowRequirements(true)}
-                    className="w-full flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-orange hover:text-white hover:border-chic-orange transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+                    className="w-full flex items-center gap-4 p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-gray hover:text-white hover:border-chic-gray transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
                   >
                     <ImageIcon className="w-5 h-5 md:w-6 md:h-6 group-hover:scale-110 transition-transform" />
                     <div className="flex flex-col text-left">
@@ -166,8 +166,8 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`flex items-center justify-center gap-3 p-4 md:p-6 border-2 border-chic-black text-lg md:text-xl font-bold uppercase transition-all shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] text-chic-black animate-slide-up-fade opacity-0
-                     ${link.platform === 'Instagram' ? 'bg-white hover:bg-gradient-to-tr hover:from-yellow-400 hover:via-red-500 hover:to-purple-500 hover:text-white hover:border-transparent' : ''}
-                     ${link.platform === 'Youtube' ? 'bg-white hover:bg-[#FF0000] hover:text-white hover:border-[#FF0000]' : ''}
+                     ${link.platform === 'Instagram' ? 'bg-white hover:bg-gradient-to-tr hover:from-gray-500 hover:via-gray-700 hover:to-black hover:text-white hover:border-transparent' : ''}
+                     ${link.platform === 'Youtube' ? 'bg-white hover:bg-[#666666] hover:text-white hover:border-[#666666]' : ''}
                    `}
                   style={{ animationDelay: `${300 + idx * 100}ms` }}
                 >
@@ -194,7 +194,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
               <span className="text-white font-bold tracking-wider">系統需求文件細項</span>
               <button
                 onClick={() => setShowRequirements(false)}
-                className="text-white hover:text-chic-orange transition-colors"
+                className="text-white hover:text-chic-gray transition-colors"
               >
                 <X className="w-6 h-6 md:w-8 md:h-8" />
               </button>
@@ -211,7 +211,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
                     e.stopPropagation();
                     setViewerImage(img);
                   }}
-                  className="flex flex-col items-center justify-center p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-orange hover:text-white hover:border-chic-orange transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+                  className="flex flex-col items-center justify-center p-4 border border-chic-black bg-white text-chic-black hover:bg-chic-gray hover:text-white hover:border-chic-gray transition-all group shadow-[4px_4px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
                 >
                   <ImageIcon className="w-8 h-8 md:w-10 md:h-10 mb-3 group-hover:scale-110 transition-transform" />
                   <div className="font-bold text-sm text-center flex flex-col items-center">
@@ -239,21 +239,21 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ project, isOpen, onClos
               <div className="flex gap-4 pointer-events-auto">
                 <button
                   onClick={zoomIn}
-                  className="text-white hover:text-chic-orange transition-colors"
+                  className="text-white hover:text-chic-gray transition-colors"
                   title="放大"
                 >
                   <ZoomIn className="w-6 h-6 md:w-8 md:h-8" />
                 </button>
                 <button
                   onClick={zoomOut}
-                  className="text-white hover:text-chic-orange transition-colors"
+                  className="text-white hover:text-chic-gray transition-colors"
                   title="縮小"
                 >
                   <ZoomOut className="w-6 h-6 md:w-8 md:h-8" />
                 </button>
                 <button
                   onClick={() => setViewerImage(null)}
-                  className="text-white hover:text-chic-orange transition-colors ml-4 border-l border-white/20 pl-4"
+                  className="text-white hover:text-chic-gray transition-colors ml-4 border-l border-white/20 pl-4"
                   title="關閉"
                 >
                   <X className="w-6 h-6 md:w-8 md:h-8" />
