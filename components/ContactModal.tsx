@@ -25,7 +25,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
       onClick={onClose}
     >
       <div
-        className="bg-chic-white border-2 border-chic-black w-full max-w-md relative shadow-[12px_12px_0px_0px_rgba(255,79,0,1)] animate-modal-pop origin-center perspective-1000"
+        className="bg-chic-white border-2 border-chic-black w-full max-w-md relative shadow-[12px_12px_0px_0px_rgba(119,119,119,1)] animate-modal-pop origin-center perspective-1000"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
@@ -37,7 +37,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
           <button
             onClick={onClose}
             data-cursor="hover"
-            className="hover:text-chic-orange transition-colors z-10 animate-slide-up-fade [animation-delay:150ms] opacity-0"
+            className="hover:text-chic-gray transition-colors z-10 animate-slide-up-fade [animation-delay:150ms] opacity-0"
           >
             <X className="w-6 h-6 md:w-8 md:h-8" />
           </button>
@@ -55,7 +55,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
               data-cursor="hover"
               className="w-full flex items-center gap-4 p-3 md:p-4 border border-chic-black hover:bg-chic-black hover:text-white transition-all group animate-slide-up-fade [animation-delay:300ms] opacity-0 hover:translate-x-1 duration-200"
             >
-              <Smartphone className="w-5 h-5 md:w-6 md:h-6 text-chic-orange group-hover:text-white transition-colors" />
+              <Smartphone className="w-5 h-5 md:w-6 md:h-6 text-chic-gray group-hover:text-white transition-colors" />
               <div className="flex flex-col text-left flex-1">
                 <span className="text-[10px] md:text-xs uppercase tracking-widest text-gray-500 group-hover:text-gray-400">Phone</span>
                 <span className="text-base md:text-lg font-bold font-mono">{profileData.contact.phone}</span>
@@ -68,7 +68,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
               data-cursor="hover"
               className="w-full flex items-center gap-4 p-3 md:p-4 border border-chic-black hover:bg-chic-black hover:text-white transition-all group animate-slide-up-fade [animation-delay:400ms] opacity-0 hover:translate-x-1 duration-200"
             >
-              <Mail className="w-5 h-5 md:w-6 md:h-6 text-chic-orange group-hover:text-white transition-colors" />
+              <Mail className="w-5 h-5 md:w-6 md:h-6 text-chic-gray group-hover:text-white transition-colors" />
               <div className="flex flex-col text-left flex-1">
                 <span className="text-[10px] md:text-xs uppercase tracking-widest text-gray-500 group-hover:text-gray-400">Email</span>
                 <span className="text-base md:text-lg font-bold font-mono break-all">{profileData.contact.email}</span>
@@ -83,7 +83,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
               data-cursor="hover"
               className="flex items-center gap-4 p-3 md:p-4 border border-chic-black hover:bg-chic-black hover:text-white transition-all group animate-slide-up-fade [animation-delay:500ms] opacity-0 hover:translate-x-1 duration-200"
             >
-              <Github className="w-5 h-5 md:w-6 md:h-6 text-chic-orange group-hover:text-white transition-colors" />
+              <Github className="w-5 h-5 md:w-6 md:h-6 text-chic-gray group-hover:text-white transition-colors" />
               <div className="flex flex-col">
                 <span className="text-[10px] md:text-xs uppercase tracking-widest text-gray-500 group-hover:text-gray-400">Github</span>
                 <span className="text-base md:text-lg font-bold font-mono">@{profileData.contact.github}</span>
@@ -94,7 +94,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
           <button
             onClick={onClose}
             data-cursor="hover"
-            className="mt-2 md:mt-4 w-full bg-chic-orange text-white py-3 font-bold uppercase hover:bg-chic-black transition-colors border border-chic-black animate-slide-up-fade [animation-delay:600ms] opacity-0 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
+            className="mt-2 md:mt-4 w-full bg-chic-gray text-white py-3 font-bold uppercase hover:bg-chic-black transition-colors border border-chic-black animate-slide-up-fade [animation-delay:600ms] opacity-0 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]"
           >
             Close
           </button>
